@@ -1,0 +1,7 @@
+body { font-family: system-ui, sans-serif; background: #f8fafc; color: #0f172a; }
+main { max-width: 520px; margin: 48px auto; padding: 24px; background: white; border-radius: 16px; box-shadow: 0 8px 24px rgba(15,23,42,.08); }
+form { display: flex; gap: 8px; }
+input { flex: 1; padding: 10px 12px; border: 1px solid #e2e8f0; border-radius: 10px; }
+button { padding: 10px 16px; border: 0; border-radius: 10px; background: #2563eb; color: white; cursor: pointer; }
+li { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #e2e8f0; }
+.delete { background: #fee2e2; color: #dc2626; padding: 4px 10px; }
